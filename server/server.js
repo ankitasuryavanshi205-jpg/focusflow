@@ -19,7 +19,7 @@ app.get("/", (req, res) => {
   res.send("FocusFlow Backend Running");
 });
 
-app.listen(5000, () => {
-  console.log("Server Running on Port 5000");
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Server Running on Port ${PORT}`);
 });
 app.use("/tasks", taskRoutes);
